@@ -154,7 +154,6 @@ def go():
     print("Good bye.")
 
 go()
-def tag_unused():
-    return "___never___"
+
 
 
